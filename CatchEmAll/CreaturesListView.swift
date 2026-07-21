@@ -19,6 +19,7 @@ struct CreaturesListView: View {
             }
             .listStyle(.plain)
             .navigationTitle("Pokemon")
+            
         }
         .task {
             await creatures.getData()
