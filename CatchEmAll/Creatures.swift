@@ -9,19 +9,18 @@ import Foundation
 
 @Observable
 class Creatures{
+    
     private struct Returned:Codable{
         var count: Int
         var next: String
-        var results: [Result]
+        var results: [Creature]
     }
-    struct Result: Codable, Hashable{
-        var name: String
-        var url: String
-    }
+    
+
     
     var urlString = "https://pokeapi.co/api/v2/pokemon"
     var count = 0
-    var creaturesArray: [Result] = []
+    var creaturesArray: [Creature] = []
     
     func getData() async{
         print("🕸️ We are accessing the url \(urlString)")
